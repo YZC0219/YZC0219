@@ -17,18 +17,20 @@ def main():
     svg('energytrace.svg', 1000, 330, '''
 <text x="36" y="43" fill="#6be4c1" font-size="12" letter-spacing="3">01 / FEATURED PROJECT</text>
 <text x="32" y="110" fill="#edf4ff" font-size="50" font-weight="700">EnergyTrace <tspan font-size="26" fill="#a8bed0">能迹</tspan></text>
-<text x="36" y="153" fill="#edf4ff" font-size="21">工业能耗 · 数据工程 · 可解释分析</text>
-<text x="36" y="188" fill="#9bb0c8" font-size="15">清洗 → 数仓 → 分析 → 诊断 → 验证</text>
+<text x="36" y="153" fill="#edf4ff" font-size="21">工业能源智能决策平台</text>
+<text x="36" y="188" fill="#9bb0c8" font-size="15">查预警 → 看产量和单耗 → 试算电费 → 跟踪整改</text>
 <g fill="#0b1423" stroke="#2b4358"><rect x="36" y="226" width="105" height="64" rx="8"/><rect x="155" y="226" width="105" height="64" rx="8"/><rect x="274" y="226" width="105" height="64" rx="8"/><rect x="393" y="226" width="105" height="64" rx="8"/></g>
 <g fill="#6be4c1" font-size="23" font-weight="600"><text x="52" y="253">8</text><text x="171" y="253">6</text><text x="290" y="253">731</text><text x="409" y="253">29</text></g>
-<g fill="#9bb0c8" font-size="11"><text x="52" y="276">WORKSHOPS</text><text x="171" y="276">ENERGIES</text><text x="290" y="276">DAYS</text><text x="409" y="276">SQL QUERIES</text></g>
-<rect x="585" y="52" width="374" height="238" rx="12" fill="#0a1421" stroke="#2b4358"/><text x="607" y="79" fill="#9bb0c8" font-size="10" letter-spacing="2">ANALYTICS / VISUAL CONCEPT</text>
-<g fill="#182b3e"><rect x="607" y="96" width="97" height="40" rx="6"/><rect x="717" y="96" width="97" height="40" rx="6"/><rect x="827" y="96" width="110" height="40" rx="6"/></g>
-<g fill="#6be4c1"><rect x="620" y="108" width="31" height="4" rx="2"/><rect x="730" y="108" width="31" height="4" rx="2"/><rect x="840" y="108" width="31" height="4" rx="2"/></g>
-<g stroke="#263c50"><path d="M607 162H937M607 192H937M607 222H937M607 252H937"/></g>
-<path d="M607 245L631 220L655 231L679 205L703 214L727 175L751 193L775 163L799 181L823 162L847 197L871 177L895 157L919 174L937 151" fill="none" stroke="url(#accent)" stroke-width="3"/>
-<text x="607" y="274" fill="#7995ac" font-size="10">ILLUSTRATION · BASE DATA IS SIMULATED</text>
-''', 'EnergyTrace portfolio card. 8 workshops, 6 energy types, 731 days and 29 SQL queries. Chart is an illustration.')
+<g fill="#9bb0c8" font-size="11"><text x="52" y="276">WORKSHOPS</text><text x="171" y="276">ENERGY TYPES</text><text x="290" y="276">DAYS</text><text x="409" y="276">SQL QUERIES</text></g>
+<rect x="552" y="42" width="407" height="246" rx="14" fill="#0a1421" stroke="#32505e"/>
+<text x="578" y="80" fill="#bdd0df" font-size="16">W05 · 表面处理车间</text>
+<text x="930" y="80" text-anchor="end" fill="#6be4c1" font-size="22" font-weight="600">+29.44%</text>
+<g font-size="15" fill="#dce9f5"><text x="578" y="128">2025.10</text><text x="930" y="128" text-anchor="end">142.376 tce</text>
+<text x="578" y="193">2025.11</text><text x="930" y="193" text-anchor="end">184.296 tce</text></g>
+<rect x="578" y="141" width="272" height="13" rx="4" fill="#94b8ff"/>
+<rect x="578" y="206" width="352" height="13" rx="4" fill="#6be4c1"/>
+<text x="578" y="260" fill="#adc2d6" font-size="13" letter-spacing="1">MONTHLY ENERGY USE · SIMULATED</text>
+''', 'EnergyTrace industrial energy decision support. In this simulation, energy use at W05 rose from 142.376 tce in October to 184.296 tce in November 2025.')
     svg('operations.svg', 490, 270, '''
 <text x="27" y="35" fill="#87aaff" font-size="11" letter-spacing="2">02 / OPERATIONS</text><text x="25" y="75" fill="#edf4ff" font-size="27" font-weight="600">生产运营看板</text>
 <text x="27" y="105" fill="#9bb0c8" font-size="14">设备 · 排产 · 质量 · 库存</text>

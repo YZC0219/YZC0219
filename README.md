@@ -1,21 +1,21 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/chat-dark.svg" />
-    <img src="assets/chat-light.svg" width="100%" alt="嗨，我是 YZC0219。大数据专业学生，正在完善能迹 EnergyTrace；AI 辅助实现，用证据核验，持续学习。聊天气泡循环介绍。" />
+    <img src="assets/chat-light.svg" width="100%" alt="嗨，我是 YZC0219，数据科学与大数据技术专业学生。我在做能迹 EnergyTrace，想弄清一个车间的能耗为什么涨了近三成。" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
-    <img src="assets/typing-light.svg" width="100%" alt="循环打字：数据工程、分析与可视化、公开学习、AI 辅助构建与证据核验" />
+    <img src="assets/typing-light.svg" width="100%" alt="I study data science and build EnergyTrace. Energy use rose 29.44%. How much did output change?" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/YZC0219/industrial_energy_analysis"><strong>探索 EnergyTrace</strong></a>　✦　
-  <a href="https://yzc0219.github.io/industrial_energy_analysis/"><strong>打开在线作品 ↗</strong></a>　✦　
-  <a href="https://github.com/YZC0219?tab=repositories">浏览全部仓库</a>
+  <a href="https://github.com/YZC0219/industrial_energy_analysis"><strong>能迹 EnergyTrace</strong></a> ·
+  <a href="https://yzc0219.github.io/industrial_energy_analysis/"><strong>看在线报告 ↗</strong></a> ·
+  <a href="https://github.com/YZC0219?tab=repositories">All projects</a>
 </p>
 
 <p align="center">
@@ -24,41 +24,56 @@
   <a href="https://github.com/YZC0219/YZC0219/actions/workflows/refresh-profile.yml"><img src="https://github.com/YZC0219/YZC0219/actions/workflows/refresh-profile.yml/badge.svg" alt="Daily profile refresh" /></a>
 </p>
 
-## 01 / ABOUT　把问题变成可以验证的答案
+## 你好，我是 YZC0219
 
-你好，我是 **YZC0219**，一名大数据专业学生。现在围绕工业能耗与生产运营场景，把数据清洗、数仓建模、统计分析和交互展示串成完整作品。
+我读的是数据科学与大数据技术，最近在做一个跟工厂用能有关的项目，叫 **能迹**。
 
-我喜欢追问数据背后的细节：**异常来自业务还是清洗？任务成功后，结果真的更新了吗？图表上的结论能否追溯到原始记录？** 这些问题逐渐变成了我的项目习惯：先定义口径，再复现流程，用证据检查结果，最后把结论讲清楚。
+有一次，新数据明明已经入库，报表上的数字却没变。我顺着查询往回找，才发现日期表还停在旧的日期。两张表一关联，新数据就被筛掉了。现在我喜欢挑一条记录，从原始文件一路追到报表，看看它最后算到了哪儿。
 
-开发过程中，我使用 AI 辅助实现，通过提出问题、审查结果、复现和排错逐步理解代码。这里也记录那些让我真正学到东西的错误、修复和未完成事项。
+我平时用 AI 帮忙写代码、找思路。最有意思的部分，往往是跑出来的结果跟我想的不一样，得一步步往回查。
 
-> **目前的关注点**：工业数据链路的可靠性、异常与预测的证据核验，以及数据产品的交互表达。
+I'm YZC0219, a data science student building **EnergyTrace**. I once tracked a batch of missing readings down to a calendar table that ended too soon. Now I like to follow a reading all the way from the raw file to the chart. I use AI to help me code and test my ideas against the data.
 
-## 02 / SELECTED WORK　从一个场景持续深入
+## 项目 · Projects
 
-<a href="https://github.com/YZC0219/industrial_energy_analysis"><img src="assets/energytrace.svg" width="100%" alt="EnergyTrace 能迹：8 个车间、6 种能源、731 天、29 组 SQL 分析；基础数据为模拟数据，卡片图表为视觉示意" /></a>
+<a href="https://github.com/YZC0219/industrial_energy_analysis"><img src="assets/energytrace.svg" width="100%" alt="能迹 EnergyTrace——工业能源智能决策平台。模拟工厂表面处理车间的月能耗从 142.376 tce 增至 184.296 tce。" /></a>
 
-**能迹 EnergyTrace** 是我目前持续完善的主项目。从主动构造脏数据开始，经过可追溯清洗、MySQL 星型模型与 SQL 分析，交付交互报告，再向分层数仓、时序预测、实时管道和诊断反馈扩展。
+### [能迹 EnergyTrace——工业能源智能决策平台](https://github.com/YZC0219/industrial_energy_analysis)
 
-| 建立链路 | 核验结果 | 交付洞察 |
-|---|---|---|
-| 清洗留痕、幂等装载、历史修正 | 29 组查询快照、质量门禁、回归检查 | 能耗 / 单耗 / 费用 / 碳排放分析 |
-| Hive / Spark / DataX、Airflow | 三引擎对照、迟到数据修正实验 | 报告、FastAPI、Metabase 与统一指标 |
-| Kafka / Flink 与持久化告警 | 故障注入、恢复、重放与对账 | 异常证据问答、人工处置与历史记录 |
+最早，我想把一家模拟工厂两年的用能记录整理成一份可以筛选的报告。后来，我在报告里看到一条预警。**表面处理车间的能耗比上个月高了 29.44%，到底多用在哪儿了？**
 
-[源码与运行说明 →](https://github.com/YZC0219/industrial_energy_analysis)　[交互报告 ↗](https://yzc0219.github.io/industrial_energy_analysis/)　[工程复盘 →](https://github.com/YZC0219/industrial_energy_analysis/blob/main/docs/问题发现与工程复盘.md)
+我翻了生产记录。10 月有 8 天没开工，11 月每天都在生产。按 10 月的水平算，光是多做的那部分就要多用 29.51 吨标准煤。实际多用了 41.92 吨。两者相差的 12.41 吨，来自每平方米能耗的上升。
+
+我把这段排查过程做进了决策工作台。点开预警就能对照产量和单耗，往下还能看未来 7 天的用能预测、换个生产时段算电费，或者记下整改措施，过一段时间再看结果。
+
+**EnergyTrace** started as a report for a simulated factory. When one workshop's energy use rose 29.44%, I wanted to see how much came from higher output. The workbench now lets you follow that question from a monthly alert to a cost comparison and a follow-up review.
+
+[看在线报告 ↗](https://yzc0219.github.io/industrial_energy_analysis/) · [试用工作台](https://github.com/YZC0219/industrial_energy_analysis/blob/main/README.md#本地试用) · [读代码](https://github.com/YZC0219/industrial_energy_analysis/pull/1) · [English walkthrough](https://github.com/YZC0219/industrial_energy_analysis/blob/main/README.en.md)
+
+### 其他作品 · Other projects
 
 <p>
   <a href="https://github.com/YZC0219/production-operations-dashboard"><img src="assets/operations.svg" width="49%" alt="生产运营看板：设备、排产、质量与库存；Flask、SQLite、ECharts、Excel" /></a>
   <a href="https://github.com/YZC0219/annual-influenza-dashboard"><img src="assets/influenza.svg" width="49%" alt="年度流感监测大屏：年份、地区、年龄组联动筛选；模拟数据展示" /></a>
 </p>
 
-- **生产运营看板**：围绕设备、排产、质量和库存，加入 Excel 导入校验、角色权限、告警与运行维护入口。功能与实机验证范围以仓库说明为准。
-- **年度流感监测大屏**：探索月度趋势、地区分布、年龄组对比与联动筛选；数值为模拟数据，用于展示设计和交互。
+- [**生产运营看板**](https://github.com/YZC0219/production-operations-dashboard)　把排产、设备、质检和库存放进同一个看板，导入 Excel 时先检查数据。<br>
+  *Production dashboard for schedules, equipment, quality checks and inventory.*
+- [**年度流感监测大屏**](https://github.com/YZC0219/annual-influenza-dashboard)　用模拟数据做联动筛选，选定地区和年龄段后，就能对比不同月份的变化。<br>
+  *Explore simulated flu trends by month, region and age group.*
 
-## 03 / TOOLBOX　我正在连接的技术
+## 工具和实验 · Toolbox
 
-<img src="assets/learning-map.svg" width="100%" alt="学习路线：数据基础、处理链路、模型证据、交互交付。学习方向不代表技能熟练度评级。" />
+做能迹时，我用 Python 清洗数据，在 MySQL 里写 SQL 做汇总，FastAPI 把查询结果送到页面。为了查出改动影响了哪些数字，项目里留了 29 组 SQL 的查询结果，可以逐项对照。页面上的筛选和操作则用 Playwright 来测。
+
+我还拿 [1.057 GB 的公开电力数据](https://github.com/YZC0219/industrial_energy_analysis/tree/main/bigdata_benchmark)做过一次单机实验。PySpark 用 56.78 秒跑完清洗和汇总。其中一份 850.7 MB 的电表文件转成 Parquet 后只剩 100.89 MB。
+
+*I use Python, MySQL and FastAPI to build the app, then check the results with SQL snapshots and browser tests. In a separate PySpark experiment, I processed 1.057 GB of public electricity data in 56.78 seconds on one machine.*
+
+<details>
+<summary>展开学习路线和工具清单 · Tools I use</summary>
+
+<img src="assets/learning-map.svg" width="100%" alt="从数据清洗、数仓建模到预测、报告和交互界面。" />
 
 <!-- TOOLBOX:START -->
 ### 数据分析与建模
@@ -145,32 +160,21 @@ PostgreSQL 用于 Airflow 元数据库；openpyxl 支持看板 Excel 导入；py
 <p align="center"><sub>图标表示项目涉及的技术与工具，不代表熟练度评级；部分扩展需要独立环境或可选依赖。</sub></p>
 <!-- TOOLBOX:END -->
 
-<details>
-<summary><strong>展开我的实践方向与下一步</strong></summary>
-
-| 方向 | 已在项目中尝试 | 接下来想做 |
-|---|---|---|
-| 数据工程 | 星型模型、分层数仓、增量修正、CDC 与调度 | 更完整的独立复现、故障恢复和运行保障 |
-| 模型与证据 | 滚动时序验证、异常检测、证据归因 | 接入真实事件标签，检查跨数据场景的适用性 |
-| 数据产品 | 网页报告、BI、诊断工作台与反馈 | 完善筛选语义、交互体验和处置流程 |
-
-这些是学习与实践方向。单节点实验、模拟结果、真实数据案例都有各自适用范围；生产部署、真实节能效果与多节点高可用尚需进一步验证。
-
 </details>
 
-## 04 / FIELD NOTES　错误也是项目的一部分
+## 项目笔记 · Field notes
 
-**01 · 一次清洗修复。** 删除离群值整行，让 34 个“车间 × 日期”缺少能源品种，随后产生假异常。改为异常单元格置空再插补，缺失品种的车间日降到 0，并用回归测试固化。
+**清洗后反而多了预警。** 一行里只有一个读数异常，我却删掉了整行，连正常的数据也一起丢了。按车间和日期统计，有 34 组记录少了一种能源。我改成只补有问题的读数，重新跑了一遍，这个数字就降到了 0。
 
-**02 · 一次链路排查。** 新数据进入事实表，报告却没变：日期维表未覆盖新增日期，`INNER JOIN` 过滤了记录。这个问题让我学会同时检查任务状态、数据覆盖与最终结果。
+**电费能降，用电量却没变。** 我把一部分生产挪到电价低的时段。按示例算，一天能少花 860 元，用电量却一度都没少。现在再看节能方案，我会分别问两句。少花了多少钱？少用了多少能源？
 
-[完整工程复盘 →](https://github.com/YZC0219/industrial_energy_analysis/blob/main/docs/问题发现与工程复盘.md)　[两个月学习计划 →](https://github.com/YZC0219/industrial_energy_analysis/blob/main/docs/两个月项目学习计划.md)
+*Two lessons stuck with me. Dropping a whole row can erase good readings along with a bad one. Moving a shift can also lower the bill without saving a single kilowatt-hour.*
 
-## 05 / BUILD LOG　让持续投入看得见
+[排查笔记](https://github.com/YZC0219/industrial_energy_analysis/blob/main/docs/问题发现与工程复盘.md) · [学习计划](https://github.com/YZC0219/industrial_energy_analysis/blob/main/docs/两个月项目学习计划.md)
+
+## 近期动态 · Activity
 
 <img src="assets/activity.svg" width="100%" alt="过去一年 GitHub 贡献热力图、近 30 日活跃天数、公开仓库与 Stars；每日自动刷新" />
-
-<p align="center"><strong>让每一天的贡献，连成一条前进的轨迹。</strong></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
@@ -192,7 +196,7 @@ PostgreSQL 用于 Airflow 元数据库；openpyxl 支持看板 Excel 导入；py
 
 贡献热力图来自 GitHub 原生贡献日历，覆盖过去一年；贡献并不等同于提交次数。仓库统计覆盖公开、非 Fork 仓库，语言按仓库主要语言计数。作品卡片展示精选项目的推送日期与最新提交主题。
 
-页面每日通过 GitHub Actions 刷新，也支持手动触发。聊天气泡、循环打字与作品卡图表是原创视觉设计；统计区与贡献贪吃蛇使用真实 GitHub 数据，更新失败时保留之前版本。[查看刷新记录](https://github.com/YZC0219/YZC0219/actions/workflows/refresh-profile.yml) · [查看生成脚本](scripts/update_profile.py)
+页面每日通过 GitHub Actions 刷新，也支持手动触发。能迹卡片展示的是模拟车间的月度数据。贡献图和贪吃蛇使用我的 GitHub 贡献记录。[查看刷新记录](https://github.com/YZC0219/YZC0219/actions/workflows/refresh-profile.yml) · [查看生成脚本](scripts/update_profile.py)
 
 </details>
 
@@ -204,7 +208,3 @@ PostgreSQL 用于 Airflow 元数据库；openpyxl 支持看板 Excel 导入；py
 聊天气泡与打字：[生成源码](scripts/create_social_assets.py)。实验室动画：[生成源码](scripts/create_intro.py)。贡献贪吃蛇：[Platane/snk](https://github.com/Platane/snk)。技术图标：[TechStack Generator](https://techstack-generator.vercel.app/)、[Skill Icons](https://github.com/tandpfun/skill-icons)、[Devicon](https://github.com/devicons/devicon) 与 [Simple Icons](https://github.com/simple-icons/simple-icons)。少数工具使用原创缩写标识；来源见[图标说明](assets/icons/NOTICE.md)。
 
 </details>
-
----
-
-<p align="center"><strong>从数据出发，让每一个结论有据可查。</strong><br /><sub>ASK BETTER QUESTIONS. BUILD THOUGHTFULLY. KEEP LEARNING.</sub></p>
