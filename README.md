@@ -187,9 +187,9 @@ PostgreSQL 用于 Airflow 元数据库；openpyxl 支持看板 Excel 导入；py
 <summary>查看最新提交与统计说明</summary>
 
 <!-- ACTIVITY:START -->
-最近刷新：**2026-12-31 · Asia/Shanghai**。贡献日历与作品更新每天自动同步。
+最近刷新：**2027-01-01 · Asia/Shanghai**。贡献日历与作品更新每天自动同步。
 
-- [EnergyTrace · 能迹](https://github.com/YZC0219/industrial_energy_analysis) · 2026-12-31 · [feat(studio): React Studio 接入执行偏差重排、收益不确定性与企业数据质量面板 / Integrate execution replanning, uncertainty analysis, and enterprise data quality tabs into React Studio](https://github.com/YZC0219/industrial_energy_analysis/commit/be3d5d92d200abd6eb6d26b0acf8d724586e5f77)
+- [EnergyTrace · 能迹](https://github.com/YZC0219/industrial_energy_analysis) · 2027-01-01 · [feat(studio): React Studio 企业闭环联动、6 页签浏览器验收、全栈 CI 与双语文档同步 / Wire enterprise closed-loop in React Studio with 6-tab Playwright E2E, CI coverage, and bilingual docs](https://github.com/YZC0219/industrial_energy_analysis/commit/50a7c4265b39cff5f661ab21145780778cbbf183)
 - [流感监测大屏](https://github.com/YZC0219/annual-influenza-dashboard) · 2026-11-16 · [为在线演示补上圆形图谱和可拖动月份印章。](https://github.com/YZC0219/annual-influenza-dashboard/commit/8cd3709ece4106f9dc7bf6935a2d4a4ea862f4b5)
 - [生产运营看板](https://github.com/YZC0219/production-operations-dashboard) · 2026-09-22 · [feat: add device configuration alarms OEE backups and Windows service](https://github.com/YZC0219/production-operations-dashboard/commit/fc717abab31017fb149fc3b3b399c8e37e263734)
 <!-- ACTIVITY:END -->
